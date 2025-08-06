@@ -1,0 +1,7 @@
+[project]
+name = "langchain-chat-with-your-data"
+version = "0.1.0"
+description = "Retrieval Augmented Generation (RAG)"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []

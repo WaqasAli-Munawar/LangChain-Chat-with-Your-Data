@@ -1,0 +1,14 @@
+[project]
+name = "langchain-chat-with-your-data"
+version = "0.1.0"
+description = "Retrieval Augmented Generation (RAG)"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "chromadb>=1.0.15",
+    "langchain-chroma>=0.2.5",
+    "lark>=1.2.2",
+    "pydub>=0.25.1",
+    "pypdf>=5.9.0",
+    "yt-dlp>=2025.7.21",
+]
